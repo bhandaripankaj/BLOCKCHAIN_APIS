@@ -17,7 +17,7 @@ module.exports={
 
     async webhook (req,res){
         try {
-            console.log("got webhook" + req + "   type: " + req.body.message_type);
+            // add webhook flow
             if (req.body.message_type === 'new_connection') {
               console.log("new connection notification");
               const attribs = cache.get(req.body.object_id)
